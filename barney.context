@@ -8,7 +8,7 @@
 			"commit": "7e16e0abe39c8f4c8265d53dfec7380b800fd737"
 		},
 		"barney.ci/golang": {
-			"commit": "3f651e2e92f75f46fa31c4723cda0290f64bce6c"
+			"commit": "6cda5db5f9c68645aa929a57e26dadb28636a649"
 		},
 		"barney.ci/scdoc": {
 			"commit": "f995152a8f53f84aab359b47384da9291ddfb409"
